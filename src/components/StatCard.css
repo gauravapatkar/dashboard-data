@@ -1,0 +1,87 @@
+/* components/StatCard.css */
+
+.stat-card {
+  background: var(--bg-surface);
+  border-radius: var(--radius-lg);
+  padding: 22px 22px 18px;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--gray-200);
+  position: relative;
+  overflow: hidden;
+  transition: all var(--transition);
+}
+
+.stat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+
+.stat-card__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+/* Icon */
+.stat-card__icon {
+  width: 46px; height: 46px;
+  border-radius: 12px;
+  display: grid; place-items: center;
+  font-size: 22px;
+}
+
+.stat-card__icon--brand  { background: var(--brand-50);  color: var(--brand-600);  }
+.stat-card__icon--green  { background: #dcfce7; color: #166534; }
+.stat-card__icon--amber  { background: #fef9c3; color: #854d0e; }
+.stat-card__icon--red    { background: #fee2e2; color: #991b1b; }
+.stat-card__icon--purple { background: #f3e8ff; color: #6b21a8; }
+.stat-card__icon--cyan   { background: #cffafe; color: #155e75; }
+
+/* Trend badge */
+.stat-card__trend {
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 99px;
+}
+
+.stat-card__trend--up   { background: #dcfce7; color: #166534; }
+.stat-card__trend--down { background: #fee2e2; color: #991b1b; }
+
+/* Values */
+.stat-card__value {
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--gray-900);
+  letter-spacing: -1px;
+  line-height: 1;
+  margin-bottom: 4px;
+}
+
+.stat-card__label {
+  font-size: 13px;
+  color: var(--gray-500);
+  font-weight: 500;
+}
+
+.stat-card__sub {
+  font-size: 11.5px;
+  color: var(--gray-400);
+  margin-top: 6px;
+}
+
+/* Decorative bottom bar */
+.stat-card__bar {
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  height: 3px;
+  border-radius: 0 0 var(--radius-lg) var(--radius-lg);
+}
+
+.stat-card__bar--brand  { background: var(--brand-500);  }
+.stat-card__bar--green  { background: var(--success);    }
+.stat-card__bar--amber  { background: var(--warning);    }
+.stat-card__bar--red    { background: var(--danger);     }
+.stat-card__bar--purple { background: #a855f7;           }
+.stat-card__bar--cyan   { background: #06b6d4;           }

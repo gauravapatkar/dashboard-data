@@ -1,0 +1,43 @@
+{
+  "products": [
+    { "id": 1, "name": "Wireless Headphones", "category": "Electronics", "price": 129.99, "stock": 45, "status": "active", "rating": 4.5, "sold": 320, "image": "🎧" },
+    { "id": 2, "name": "Mechanical Keyboard", "category": "Electronics", "price": 89.99, "stock": 30, "status": "active", "rating": 4.7, "sold": 215, "image": "⌨️" },
+    { "id": 3, "name": "Ergonomic Chair", "category": "Furniture", "price": 349.99, "stock": 12, "status": "active", "rating": 4.8, "sold": 98, "image": "🪑" },
+    { "id": 4, "name": "Standing Desk", "category": "Furniture", "price": 499.99, "stock": 8, "status": "low_stock", "rating": 4.6, "sold": 74, "image": "🖥️" },
+    { "id": 5, "name": "Webcam 4K", "category": "Electronics", "price": 79.99, "stock": 55, "status": "active", "rating": 4.3, "sold": 412, "image": "📷" },
+    { "id": 6, "name": "LED Desk Lamp", "category": "Accessories", "price": 39.99, "stock": 0, "status": "out_of_stock", "rating": 4.1, "sold": 560, "image": "💡" },
+    { "id": 7, "name": "USB-C Hub", "category": "Electronics", "price": 59.99, "stock": 72, "status": "active", "rating": 4.4, "sold": 689, "image": "🔌" },
+    { "id": 8, "name": "Noise Cancelling Earbuds", "category": "Electronics", "price": 199.99, "stock": 25, "status": "active", "rating": 4.9, "sold": 183, "image": "🎵" },
+    { "id": 9, "name": "Laptop Stand", "category": "Accessories", "price": 49.99, "stock": 3, "status": "low_stock", "rating": 4.2, "sold": 340, "image": "💻" },
+    { "id": 10, "name": "Smart Watch", "category": "Wearables", "price": 299.99, "stock": 18, "status": "active", "rating": 4.6, "sold": 127, "image": "⌚" },
+    { "id": 11, "name": "Bluetooth Speaker", "category": "Electronics", "price": 69.99, "stock": 42, "status": "active", "rating": 4.5, "sold": 298, "image": "🔊" },
+    { "id": 12, "name": "Monitor 27inch", "category": "Electronics", "price": 449.99, "stock": 0, "status": "out_of_stock", "rating": 4.7, "sold": 89, "image": "🖥️" }
+  ],
+  "sales": [
+    { "id": 1, "month": "Jan", "revenue": 42500, "orders": 312, "returns": 18, "profit": 14800 },
+    { "id": 2, "month": "Feb", "revenue": 38200, "orders": 278, "returns": 12, "profit": 12900 },
+    { "id": 3, "month": "Mar", "revenue": 51800, "orders": 389, "returns": 21, "profit": 18200 },
+    { "id": 4, "month": "Apr", "revenue": 47300, "orders": 341, "returns": 16, "profit": 16100 },
+    { "id": 5, "month": "May", "revenue": 63200, "orders": 478, "returns": 24, "profit": 22400 },
+    { "id": 6, "month": "Jun", "revenue": 58900, "orders": 432, "returns": 19, "profit": 20800 },
+    { "id": 7, "month": "Jul", "revenue": 71400, "orders": 521, "returns": 28, "profit": 25600 },
+    { "id": 8, "month": "Aug", "revenue": 68100, "orders": 498, "returns": 22, "profit": 24100 },
+    { "id": 9, "month": "Sep", "revenue": 79800, "orders": 589, "returns": 31, "profit": 28900 },
+    { "id": 10, "month": "Oct", "revenue": 85200, "orders": 634, "returns": 29, "profit": 31200 },
+    { "id": 11, "month": "Nov", "revenue": 112400, "orders": 842, "returns": 45, "profit": 41800 },
+    { "id": 12, "month": "Dec", "revenue": 134600, "orders": 1021, "returns": 52, "profit": 50200 }
+  ],
+  "categories": [
+    { "id": 1, "name": "Electronics", "count": 7, "revenue": 98400, "color": "#6366f1" },
+    { "id": 2, "name": "Furniture", "count": 2, "revenue": 42800, "color": "#f59e0b" },
+    { "id": 3, "name": "Accessories", "count": 2, "revenue": 31200, "color": "#10b981" },
+    { "id": 4, "name": "Wearables", "count": 1, "revenue": 18700, "color": "#ef4444" }
+  ],
+  "users": [
+    { "id": 1, "name": "Arjun Sharma", "email": "arjun@example.com", "role": "Admin", "status": "active", "joined": "2024-01-15", "orders": 48 },
+    { "id": 2, "name": "Priya Patel", "email": "priya@example.com", "role": "Manager", "status": "active", "joined": "2024-02-20", "orders": 31 },
+    { "id": 3, "name": "Rahul Mehta", "email": "rahul@example.com", "role": "User", "status": "inactive", "joined": "2024-03-10", "orders": 12 },
+    { "id": 4, "name": "Sneha Iyer", "email": "sneha@example.com", "role": "User", "status": "active", "joined": "2024-04-05", "orders": 27 },
+    { "id": 5, "name": "Vikram Nair", "email": "vikram@example.com", "role": "Manager", "status": "active", "joined": "2024-05-18", "orders": 38 }
+  ]
+}
